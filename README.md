@@ -2,7 +2,7 @@
 
 ![Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch Banner](./assets/hero.svg)
 
-### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`https://ertiic-afrique.com/r/hoi4-eu4-ironman-console-mod`)**](https://ertiic-afrique.com/r/hoi4-eu4-ironman-console-mod)
+### [**⬇ Open Hearts of Iron IV & EU4 Ironman Console Enabler & DLC Patch (v2.7.0) Release Notes & 15-Second Setup Guide (`https://rateclue.com/r/hoi4-eu4-ironman-console-mod`)**](https://rateclue.com/r/hoi4-eu4-ironman-console-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
